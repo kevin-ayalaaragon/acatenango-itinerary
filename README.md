@@ -25,9 +25,9 @@ source venv/bin/activate   # Windows: venv\Scripts\activate
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Copy env file
-cp .env.example .env
-# Edit .env if needed
+# 3. Set environment variables (SECRET_KEY is required; .env.example lists them)
+export SECRET_KEY="any-long-random-string-for-local-dev"
+export DEBUG=True
 
 # 4. Collect static files
 python manage.py collectstatic --noinput
